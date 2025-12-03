@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCHIVES by Martín Isch</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: #eee;
+            padding: 40px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        h1 {
+            font-size: 42px;
+            letter-spacing: 2px;
+        }
+        p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+            font-size: 18px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ARCHIVES</h1>
+    <h3>by Martín Isch</h3>
+</header>
+
+<p>
+    I am a photographer who captures meaningful moments everywhere I go.  
+    From sports action to nature trips, creative photoshoots, and events,  
+    my work focuses on emotion, atmosphere, and storytelling.  
+    Every image represents a story that reveals itself when viewed the right way.
+</p>
+
+</body>
+</html>
